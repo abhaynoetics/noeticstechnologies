@@ -216,7 +216,7 @@ section{position:relative}
 /* roles */
 .roles{display:flex;flex-direction:column;align-items:center;gap:14px}
 .tier{width:100%;display:flex;justify-content:space-between;align-items:center;gap:30px;padding:22px 30px;background:var(--white);border:1px solid var(--line);border-left:4px solid var(--indigo);border-radius:14px;box-shadow:var(--shadow)}
-.tier.t1{width:62%}.tier.t2{width:81%}
+.tier.t1{width:72%}.tier.t2{width:86%}
 .tier .who{font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--indigo)}
 .tier h3{font-size:19px;margin-top:4px}
 .tier .q{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--ink2);max-width:44ch;text-align:right;line-height:1.45}
@@ -418,3 +418,38 @@ footer .backed .sep{height:30px}
 .state{position:absolute;top:24px;right:24px;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px}
 .state.live{background:var(--indigo);color:#fff}
 .state.soon{background:var(--white);color:var(--muted);border:1px dashed var(--line2)}
+
+/* how it works: data, then the air-gapped server training the model, then applications */
+.flowx{display:grid;grid-template-columns:minmax(0,1fr) 48px minmax(0,1.3fr) 48px minmax(0,1fr);align-items:center}
+.flowx .link{position:relative;height:2px;background:linear-gradient(90deg,var(--tintb),var(--indigo2))}
+.flowx .link::after{content:"";position:absolute;right:-1px;top:-4px;width:10px;height:10px;border-radius:50%;background:var(--white);border:2px solid var(--indigo)}
+.flowx .card h3{font-size:19px;margin-top:12px}
+.fx-list{list-style:none;margin-top:12px}
+.fx-list li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:14.5px}
+.fx-list li b{font-weight:600;color:var(--ink)}
+.fx-list li span{color:var(--muted);font-size:13.5px;text-align:right}
+.fx-list.apps li{align-items:center}
+.fx-list.apps li>span{display:flex;flex-direction:column;text-align:left}
+.fx-list.apps li>span span{text-align:left}
+.fx-list.apps em{font-style:normal;font-size:11.5px;font-weight:700;padding:2px 9px;border-radius:99px;flex-shrink:0}
+.fx-list.apps em.live{background:var(--indigo);color:#fff}
+.fx-list.apps em.soon{border:1px dashed var(--line2);color:var(--muted)}
+.airgap{position:relative;border:2px dashed var(--indigo3);border-radius:22px;padding:42px 22px 22px;background:linear-gradient(180deg,#F5F6FF,#FFFFFF);box-shadow:var(--shadow)}
+.ag-top{position:absolute;top:-15px;left:22px;display:inline-flex;align-items:center;gap:8px;padding:5px 14px 5px 8px;border-radius:99px;background:var(--ink);color:#fff;font-size:12.5px;font-weight:600;letter-spacing:.04em}
+.ag-top .lock{width:20px;height:20px;border-radius:50%;background:rgba(255,255,255,.14);display:inline-flex;align-items:center;justify-content:center}
+.ag-top .lock svg{width:13px;height:13px;stroke:#fff;fill:none;stroke-width:2}
+.airgap .step{margin-bottom:14px}
+.ag-row{padding:14px 16px;border-radius:14px;background:var(--white);border:1px solid var(--line);margin-top:10px}
+.ag-row b{display:block;font-size:15px;color:var(--ink)}
+.ag-row span{display:block;font-size:13.5px;color:var(--muted);line-height:1.5;margin-top:3px}
+.ag-row.core{background:linear-gradient(135deg,#5A64EC,#3E48D6);border-color:transparent;box-shadow:0 16px 32px -20px rgba(70,81,230,.8)}
+.ag-row.core b{color:#fff;font-family:var(--serif);font-size:18px;font-weight:650}
+.ag-row.core span{color:#DDE0FF}
+.mini{display:grid;grid-template-columns:repeat(18,1fr);gap:4px;margin-top:10px}
+.mini span{aspect-ratio:1;border-radius:3px;background:var(--off);margin:0}
+.mini span.on{background:var(--indigo)}
+@media(max-width:1100px){.flowx{grid-template-columns:1fr}.flowx .link{width:2px;height:40px;justify-self:center;background:linear-gradient(180deg,var(--tintb),var(--indigo2))}.flowx .link::after{right:-5px;top:auto;bottom:-6px}.flowx>.card,.flowx>.airgap{max-width:640px;width:100%;justify-self:center}}
+.tier .q2{font-size:16px;color:var(--ink2);max-width:46ch;text-align:right;line-height:1.5}
+@media(max-width:760px){.tier .q2{text-align:left}}
+.tier h3{white-space:nowrap}
+@media(max-width:760px){.tier h3{white-space:normal}}
