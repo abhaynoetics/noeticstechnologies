@@ -513,6 +513,6 @@ footer .backed .sep{height:30px}
 .page-hero h1:has(.br-wide){max-width:none}
 @media(max-width:700px){.cta h2,.page-hero h1:has(.br-wide){font-size:clamp(21px,6.4vw,30px);letter-spacing:-.015em}}
 /* foundation bar under the tiers: flat navy */
-.roles .base{display:flex;justify-content:center;align-items:center;min-height:94px;padding:22px 30px;border:0;border-radius:14px;background:var(--deep);color:#fff;box-shadow:none}
+.roles .base{display:flex;justify-content:center;align-items:center;min-height:94px;padding:22px 30px;border:0;border-radius:14px;background:var(--indigo);color:#fff;box-shadow:none}
 .roles .base strong{font-family:var(--serif);font-size:25px;font-weight:700;letter-spacing:-.012em;line-height:1.25;color:#fff;text-align:center}
 @media(max-width:760px){.roles .base{padding:22px 20px}.roles .base strong{font-size:21px;text-wrap:balance}}
