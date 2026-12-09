@@ -163,7 +163,7 @@ section{position:relative}
 @media(max-width:560px){.stack-vis{grid-template-columns:1fr}.layers{flex-direction:column;gap:12px;padding:0}}
 
 /* how it works: route diagram */
-.route{display:grid;grid-template-columns:250px 96px 1fr 96px 300px;align-items:center}
+.route{display:grid;grid-template-columns:240px 64px minmax(0,1fr) 64px 290px;align-items:center}
 .route .link{position:relative;height:2px;background:linear-gradient(90deg,var(--tintb),var(--indigo2))}
 .route .link.o{background:linear-gradient(90deg,var(--indigo2),#E8A27C)}
 .route .link::after{content:"";position:absolute;right:-1px;top:-4px;width:10px;height:10px;border-radius:50%;background:var(--white);border:2px solid var(--indigo)}
@@ -385,3 +385,36 @@ footer .backed .sep{height:30px}
 @media(max-width:560px){.layers{display:flex;flex-direction:column;gap:12px}.layers div{position:static;transform:none}}
 @media(max-width:520px){.backed.big img.artpark{height:40px}.backed.big img.iisc{height:58px}.backed img.artpark{height:32px}.backed img.iisc{height:46px}}
 .backed.big .bl{display:none}
+
+/* numbered steps on the how-it-works diagram */
+.step{display:inline-flex;align-items:center;gap:9px;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--indigo)}
+.step em{font-style:normal;width:24px;height:24px;border-radius:50%;background:var(--indigo);color:#fff;font-size:12.5px;letter-spacing:0;display:inline-flex;align-items:center;justify-content:center}
+.step.o{color:var(--orange)}.step.o em{background:var(--orange)}
+.brainbox .step{margin-bottom:16px}
+.pchips{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.pchip{display:flex;align-items:center;gap:8px;padding:11px 12px;min-width:0;border-radius:12px;border:1px dashed var(--line2);background:var(--white);font-size:14px;font-weight:600;color:var(--faint)}
+.pchip i{width:9px;height:9px;border-radius:50%;background:var(--line2);flex-shrink:0}
+.pchip.on{border:1px solid var(--indigo3);background:var(--tint);color:var(--deep)}
+.pchip.on i{background:var(--indigo);box-shadow:0 0 0 4px var(--tint2)}
+.pchip.idle{grid-column:1/-1;justify-content:center;font-weight:500;font-size:13.5px;background:repeating-linear-gradient(135deg,var(--alt) 0 8px,var(--white) 8px 16px)}
+@media(max-width:520px){.pchips{grid-template-columns:1fr 1fr}}
+
+/* before and after */
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.ba .bign{font-family:var(--serif);font-size:48px;font-weight:650;line-height:1;margin-top:16px;color:var(--faint)}
+.ba .bign.acc{color:var(--indigo)}
+.ba h3{font-size:22px;margin-top:12px}
+.sysrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.sysrow span{font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:8px;border:1px dashed var(--line2);background:var(--alt);color:var(--muted)}
+.ba .after{border-color:var(--tintb);background:linear-gradient(180deg,#F6F7FF,#FFFFFF)}
+.ba .after .sysrow span{border:1px solid var(--tintb);background:var(--white);color:var(--deep);box-shadow:0 0 0 3px var(--tint)}
+.ba ul{list-style:none;margin-top:20px}
+.ba li{display:flex;gap:12px;align-items:baseline;padding:11px 0;border-top:1px solid var(--line);font-size:15.5px;line-height:1.5}
+.ba li i{font-style:normal;font-weight:700;width:16px;flex-shrink:0;color:var(--orange)}
+.ba .after li i{color:var(--indigo)}
+@media(max-width:860px){.ba{grid-template-columns:1fr}}
+.uses .card{position:relative}
+.uses .card h3{margin-top:0;padding-right:70px}
+.state{position:absolute;top:24px;right:24px;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px}
+.state.live{background:var(--indigo);color:#fff}
+.state.soon{background:var(--white);color:var(--muted);border:1px dashed var(--line2)}
