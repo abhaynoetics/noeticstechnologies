@@ -12,86 +12,72 @@
 <meta property="og:description" content="Where Noetics runs, how it reads data, who can see what, and how our hosted pilot service NoeticsChat handles documents." />
 <meta property="og:url" content="https://www.noeticstechnologies.com/security/" />
 <meta name="twitter:card" content="summary" />
-<meta name="theme-color" content="#08080a" />
+<meta name="theme-color" content="#FBFBFD" />
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
-<link rel="preload" href="/assets/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin />
-<link rel="preload" href="/assets/fonts/space-grotesk-latin-wght.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/source-serif-4-latin-wght.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/assets/fonts/ibm-plex-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="/assets/site.css" />
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Noetics","legalName":"Noetics Technologies Pvt Ltd","url":"https://www.noeticstechnologies.com/","logo":"https://www.noeticstechnologies.com/assets/favicon.svg","email":"abhay@noeticstechnologies.com","description":"Noetics builds a self-learning foundation model of each organisation from its own data, running on local models on the organisation's own hardware.","address":{"@type":"PostalAddress","streetAddress":"177, HMT Colony, HMT Staff Quarters, HMT Estate, Jalahalli","addressLocality":"Bengaluru","addressRegion":"Karnataka","postalCode":"560013","addressCountry":"IN"},"founder":{"@type":"Person","name":"Abhay Aradhya"},"contactPoint":{"@type":"ContactPoint","contactType":"sales and support","email":"abhay@noeticstechnologies.com","areaServed":"Worldwide","availableLanguage":"English"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Noetics","legalName":"Noetics Technologies Pvt Ltd","url":"https://www.noeticstechnologies.com/","logo":"https://www.noeticstechnologies.com/assets/favicon.svg","email":"abhay@noeticstechnologies.com","description":"Noetics gives every organisation a brain that knows its own business: one sovereign model that connects every system, learns what causes what and runs on one GPU inside the organisation’s walls. Incubated at ARTPARK, IISc Bengaluru.","address":{"@type":"PostalAddress","streetAddress":"177, HMT Colony, HMT Staff Quarters, HMT Estate, Jalahalli","addressLocality":"Bengaluru","addressRegion":"Karnataka","postalCode":"560013","addressCountry":"IN"},"founder":{"@type":"Person","name":"Abhay Aradhya"},"contactPoint":{"@type":"ContactPoint","contactType":"sales and support","email":"abhay@noeticstechnologies.com","areaServed":"Worldwide","availableLanguage":"English"}}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<canvas id="brain" aria-hidden="true"></canvas>
 <header class="nav" id="nav">
   <div class="nav-inner">
-    <a href="/" class="brand" aria-label="Noetics home">Noetics<span class="dot"></span></a>
+    <a href="/" class="brand" aria-label="Noetics home">Noetics<i>.</i></a>
     <nav class="nav-links" aria-label="Main">
       <a href="/#product">Product</a>
       <a href="/#how">How it works</a>
+      <a href="/#industries">Industries</a>
       <a href="/security/" aria-current="page">Security</a>
       <a href="/about/">About</a>
-      <a href="/contact/" class="nav-cta">Contact us</a>
+      <a href="/contact/" class="nav-cta">Book a demo</a>
       <button type="button" class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span></button>
     </nav>
   </div>
   <div class="mnav" id="mnav">
     <a href="/#product">Product</a>
     <a href="/#how">How it works</a>
+    <a href="/#industries">Industries</a>
     <a href="/security/" aria-current="page">Security</a>
     <a href="/about/">About</a>
-    <a href="/contact/">Contact us</a>
+    <a href="/contact/">Book a demo</a>
   </div>
 </header>
 <main id="main">
 <section class="page-hero">
   <div class="wrap">
-    <span class="label reveal">Security &amp; data</span>
-    <h1 class="display reveal" style="transition-delay:.06s">Your data stays yours. So does the model.</h1>
-    <p class="lede reveal" style="transition-delay:.12s">Noetics is built to run inside an organisation's own walls. This page explains where it runs, how it reads data, who can see what, and how our hosted pilot service, NoeticsChat, differs.</p>
+    <span class="eyebrow reveal">Security &amp; data</span>
+    <h1 class="reveal">Your data stays yours. <span class="acc">So does the model.</span></h1>
+    <p class="lede reveal">Noetics is built to run inside your walls. Here is where it runs, how it reads your data, who can see what, and how our hosted pilot service, NoeticsChat, differs.</p>
   </div>
 </section>
 
-<section class="pad" style="padding-top:32px">
+<section class="sec">
   <div class="wrap">
-    <div class="cards3 reveal s">
-      <div class="card">
-        <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></div>
-        <span class="tag">Where it runs</span>
-        <h3>On hardware you control</h3>
-        <p>Noetics runs on an on-premise appliance or on your own servers. It uses <b>local models only</b> and needs <b>no internet connection</b>, so it can run fully air-gapped.</p>
-      </div>
-      <div class="card">
-        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="5" cy="5" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="18" r="2"/><path d="M7 6l3 4M17 7l-3 3M8 17l2-3M16 17l-3-3"/></svg></div>
-        <span class="tag">How it reads data</span>
-        <h3>Data stays where it lives</h3>
-        <p>Noetics connects to your databases, machines and sensors where they are, and reads records only when a question needs them. There is <b>no second warehouse</b> and no copy sent anywhere else.</p>
-      </div>
-      <div class="card">
-        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
-        <span class="tag">Who sees what</span>
-        <h3>Scoped, cited, audited</h3>
-        <p>Every answer is scoped to what the person asking is allowed to see, <b>cites its sources</b>, and is recorded so it can be audited later. The same rules apply to your own agents.</p>
-      </div>
+    <div class="grid3 reveal">
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></div><span class="eyebrow">Where it runs</span><h3>On hardware you control</h3><p>Noetics runs on an on-premise appliance or on your own servers. It uses <b>local models only</b> and needs <b>no internet connection</b>, so it can run fully air-gapped.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="5" cy="5" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="18" r="2"/><path d="M7 6l3 4M17 7l-3 3M8 17l2-3M16 17l-3-3"/></svg></div><span class="eyebrow">How it reads data</span><h3>Data stays where it lives</h3><p>Noetics connects to your databases, machines and sensors <b>read-only</b>, where they are, and reads records only when a question needs them. There is no second warehouse and no copy sent anywhere else.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></div><span class="eyebrow">Who sees what</span><h3>Scoped, cited, audited</h3><p>Every answer is scoped to what the person asking is allowed to see, <b>cites its sources</b>, and is recorded so it can be audited later. The same rules apply to your own agents.</p></div>
     </div>
   </div>
 </section>
 
-<section class="pad soft">
+<section class="sec alt">
   <div class="wrap"><div class="prose">
-    <h2 id="model" style="margin-top:0">The model belongs to the organisation</h2>
-    <p>The data map and the organisation model are learnt from your data and run on your hardware. Your experts can inspect and change the map on screen, and the model retrains on every change, so you can see and correct what it has learnt.</p>
+    <h2 id="model" style="margin-top:0">The model belongs to you</h2>
+    <p>The organisation model is learnt from your data and runs on your hardware. Your experts can inspect and change what it has learnt on screen, and the model retrains on every change, so you can always see and correct it.</p>
     <p>When Noetics is deployed on your premises, we can reach it only in the ways your contract with us allows, such as support sessions you arrange.</p>
 
     <h2 id="noeticschat">NoeticsChat, our hosted pilot service</h2>
-    <p>NoeticsChat, at <a href="https://chat.noeticstechnologies.com">chat.noeticstechnologies.com</a>, is a separate hosted service that answers questions from an organisation's documents. It works differently from the on-premise platform, and we want to be plain about how:</p>
+    <p>NoeticsChat, at <a href="https://chat.noeticstechnologies.com">chat.noeticstechnologies.com</a>, is a separate hosted service that answers questions from an organisation’s documents. It works differently from the on-premise platform, and we want to be plain about how:</p>
     <ul>
       <li>It runs on <b>Google Cloud</b>, with the service and its data in the United States. When a document is first read, the reading can run for a short time on Google Cloud machines in the United States, Europe, India or Singapore, wherever capacity is free.</li>
       <li>To read pages and write answers, it sends <b>document text, page images and questions</b> to AI model providers through <b>OpenRouter</b>. We only allow providers that do not train on the data they receive.</li>
       <li>Sign-in uses an email address and a password; passwords are stored only as secure hashes. Account emails are sent through Loops.</li>
-      <li>Each organisation's admins decide who can see which files and folders. Answers use only what the person asking can access.</li>
+      <li>Each organisation’s admins decide who can see which files and folders. Answers use only what the person asking can access.</li>
       <li>All traffic is encrypted in transit (HTTPS, with browsers told never to accept an unencrypted connection).</li>
     </ul>
-    <p>The <a href="/privacy/">Privacy policy</a> has the full detail. If your organisation needs documents to stay on its premises, the on-premise platform is the right fit.</p>
+    <p>The <a href="/privacy/">Privacy policy</a> has the full detail. If your documents must stay on your premises, the on-premise platform is the right fit.</p>
 
     <h2 id="practices">How we work</h2>
     <ul>
@@ -101,22 +87,35 @@
     </ul>
 
     <h2 id="report">Reporting a security issue</h2>
-    <p>If you think you have found a security problem in our website or NoeticsChat, please email <a href="mailto:abhay@noeticstechnologies.com?subject=Security%20report">abhay@noeticstechnologies.com</a> with the subject "Security report". Tell us what you found and how to reproduce it. Please give us a reasonable time to fix it before telling anyone else, and do not access or change other people's data while testing. Our contact details are also published at <a href="/.well-known/security.txt">/.well-known/security.txt</a>.</p>
+    <p>If you think you have found a security problem in our website or NoeticsChat, please email <a href="mailto:abhay@noeticstechnologies.com?subject=Security%20report">abhay@noeticstechnologies.com</a> with the subject "Security report". Tell us what you found and how to reproduce it. Please give us a reasonable time to fix it before telling anyone else, and do not access or change other people’s data while testing. Our contact details are also published at <a href="/.well-known/security.txt">/.well-known/security.txt</a>.</p>
   </div></div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2 class="reveal">Questions from your security team?</h2>
+    <p class="lede reveal">We’ll walk them through the deployment, the data flows and the controls.</p>
+    <div class="ctas reveal"><a href="/contact/" class="btn btn-primary">Talk to us →</a></div>
+  </div>
 </section>
 </main>
 <footer>
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <a href="/" class="brand">Noetics<span class="dot"></span></a>
-        <p>The self-building organisation brain: a foundation model of your organisation, on your own hardware.</p>
+        <a href="/" class="brand">Noetics<i>.</i></a>
+        <p>Every organisation gets a brain that knows its own business. Built by itself, owned by you.</p>
+        <div class="backed">
+      <span class="bl">Incubated at</span>
+      <span class="logos"><img class="artpark" src="/assets/partners/artpark.png" alt="ARTPARK, AI &amp; Robotics Technology Park, I-Hub at IISc" width="758" height="168" /><span class="sep" aria-hidden="true"></span><img class="iisc" src="/assets/partners/iisc.png" alt="Indian Institute of Science (IISc), Bengaluru" width="360" height="341" /></span>
+    </div>
       </div>
       <div class="foot-col">
         <h4>Product</h4>
         <a href="/#product">The model</a>
         <a href="/#how">How it works</a>
-        <a href="/#applications">Applications</a>
+        <a href="/#uses">What teams use it for</a>
+        <a href="/#industries">Industries</a>
         <a href="/security/">Security &amp; data</a>
       </div>
       <div class="foot-col">
