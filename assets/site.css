@@ -500,3 +500,11 @@ footer .backed .sep{height:30px}
 .head.split h2{max-width:none}
 .head.split p.lede{font-size:17px;max-width:36ch}
 @media(max-width:900px){.head.split{grid-template-columns:1fr}.head.split p.lede{justify-self:start;max-width:none}}
+.stack-vis{grid-template-columns:1fr 200px}
+.stack{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:40px}
+.stack-vis{grid-template-columns:minmax(0,1fr) 170px;gap:18px}
+.layers b{font-size:15px}
+.layers span{font-size:13.5px}
+@media(max-width:960px){.stack{grid-template-columns:1fr}}
+@media(max-width:560px){.stack-vis{grid-template-columns:1fr}}
+.layers span{display:block;line-height:1.45;margin-top:2px}
