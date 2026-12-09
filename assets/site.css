@@ -512,3 +512,11 @@ footer .backed .sep{height:30px}
 .cta h2{max-width:none}
 .page-hero h1:has(.br-wide){max-width:none}
 @media(max-width:700px){.cta h2,.page-hero h1:has(.br-wide){font-size:clamp(21px,6.4vw,30px);letter-spacing:-.015em}}
+/* foundation slab under the tiers */
+.roles .base{display:flex;flex-direction:column;align-items:center;gap:6px;padding:26px 30px;border:0;border-radius:16px;background:linear-gradient(120deg,var(--indigo) 0%,#3A45C9 55%,var(--deep) 100%);color:#fff;box-shadow:0 22px 44px -20px rgba(70,81,230,.6)}
+.roles .base strong{font-family:var(--serif);font-size:25px;font-weight:600;letter-spacing:-.01em;line-height:1.2;color:#fff}
+.roles .base span{font-size:14.5px;font-weight:500;color:rgba(255,255,255,.84)}
+@media(max-width:760px){.roles .base{padding:22px 20px}.roles .base strong{font-size:21px}.roles .base span{font-size:13.5px}}
+.roles .base i{font-style:normal}
+@media(max-width:760px){.roles .base strong{font-size:clamp(17px,4.9vw,21px)}.roles .base .dot{display:none}.roles .base .nl{display:block}}
+@media(max-width:760px){.roles .base strong{font-size:21px;text-wrap:balance}}
