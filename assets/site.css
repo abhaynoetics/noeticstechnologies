@@ -508,3 +508,4 @@ footer .backed .sep{height:30px}
 @media(max-width:960px){.stack{grid-template-columns:1fr}}
 @media(max-width:560px){.stack-vis{grid-template-columns:1fr}}
 .layers span{display:block;line-height:1.45;margin-top:2px}
+.head.c p,.head.c .lede{margin-left:auto;margin-right:auto}
