@@ -453,3 +453,5 @@ footer .backed .sep{height:30px}
 @media(max-width:760px){.tier .q2{text-align:left}}
 .tier h3{white-space:nowrap}
 @media(max-width:760px){.tier h3{white-space:normal}}
+.fx-list.apps em.pilot,.state.pilot{background:var(--tint2);color:var(--deep);border:1px solid var(--tintb)}
+.uses .card h3{padding-right:86px}
