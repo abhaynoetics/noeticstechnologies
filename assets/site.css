@@ -509,3 +509,6 @@ footer .backed .sep{height:30px}
 @media(max-width:560px){.stack-vis{grid-template-columns:1fr}}
 .layers span{display:block;line-height:1.45;margin-top:2px}
 .head.c p,.head.c .lede{margin-left:auto;margin-right:auto}
+.cta h2{max-width:none}
+.page-hero h1:has(.br-wide){max-width:none}
+@media(max-width:700px){.cta h2,.page-hero h1:has(.br-wide){font-size:clamp(21px,6.4vw,30px);letter-spacing:-.015em}}
