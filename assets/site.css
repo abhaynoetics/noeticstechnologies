@@ -145,8 +145,8 @@ section{position:relative}
 .opt ul{list-style:none;margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
 .opt li{font-size:15px;line-height:1.55;padding:5px 0 5px 20px;position:relative}
 .opt li::before{content:"";position:absolute;left:2px;top:13px;width:6px;height:6px;border-radius:50%;background:var(--line2)}
-.answer-band{margin-top:22px;display:flex;align-items:center;gap:26px;padding:24px 30px;border-radius:16px;background:var(--ink);color:#E7EAF4}
-.answer-band .bl{font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);white-space:nowrap}
+.answer-band{margin-top:22px;display:flex;align-items:center;gap:26px;padding:24px 30px;border-radius:16px;background:linear-gradient(180deg,#5A64EC,#3E48D6);color:#fff;box-shadow:0 18px 36px -22px rgba(70,81,230,.8)}
+.answer-band .bl{font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#fff;white-space:nowrap}
 .answer-band .bt{font-size:18px;line-height:1.5}
 .answer-band .bt b{color:#fff}
 @media(max-width:700px){.answer-band{flex-direction:column;align-items:flex-start;gap:10px}}
@@ -259,12 +259,13 @@ section{position:relative}
 @media(max-width:520px){.stair{grid-template-columns:1fr}}
 
 /* industries */
-.ind{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.ind{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
 .ind .card .q{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--ink2);margin-top:12px;line-height:1.5}
 .chips{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:26px}
 .chips .lead{font-size:14.5px;color:var(--muted);margin-right:4px}
 .chip{font-size:13.5px;color:var(--ink2);background:var(--white);border:1px solid var(--line);padding:7px 14px;border-radius:99px}
-@media(max-width:860px){.ind{grid-template-columns:1fr}}
+@media(max-width:1100px){.ind{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.ind{grid-template-columns:1fr}}
 
 /* closing call to action */
 .cta{padding:104px 0;text-align:center;background:radial-gradient(60% 100% at 50% 0%,rgba(70,81,230,.10),transparent 70%),var(--tint)}
